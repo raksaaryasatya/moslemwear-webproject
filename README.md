@@ -41,19 +41,6 @@ Project ini memiliki dua role: **User** (pembeli) dan **Admin** (pengelola produ
 - **File Upload:** MultipartFile (disimpan di `/static/`)
 - **Arsitektur:** MVC (Model-View-Controller)
 
----
-
-## 📂 Struktur Direktori (ringkas)
-src/
-└── main/
-├── java/com/moslemwear/bismillahproject/
-│ ├── controllers/ # Controller untuk Admin, User, Cart, Item, dll.
-│ ├── models/ # Entity JPA (User, Admin, Item, Cart, History, Variety, dll.)
-│ └── repositories/ # Interface JPA Repository
-└── resources/
-├── static/ # File statis (gambar produk yang di-upload)
-└── templates/ # View (HTML dengan Thymeleaf)
-
 ## ▶️ Cara Menjalankan Project
 
 1. Clone repository ini:
